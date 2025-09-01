@@ -1,0 +1,56 @@
+com.example.tlms.app-savedstate-ktx-1.2.1-0 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\008c75e4f6a817095356ba003d65dae0\transformed\savedstate-ktx-1.2.1\res
+com.example.tlms.app-lifecycle-viewmodel-savedstate-2.8.6-1 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\0a6ba1060c762a6ab3335db4d7a14865\transformed\lifecycle-viewmodel-savedstate-2.8.6\res
+com.example.tlms.app-runtime-release-2 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\0b09107aae4c51e1520da54eff797b12\transformed\runtime-release\res
+com.example.tlms.app-activity-compose-1.9.2-3 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\120748ac5024e629deedaf773b231a15\transformed\activity-compose-1.9.2\res
+com.example.tlms.app-activity-ktx-1.9.2-4 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\1239dadc352a63aec171d70427cedb94\transformed\activity-ktx-1.9.2\res
+com.example.tlms.app-core-ktx-1.13.1-5 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\13fb722b44470052b6fe76d18e9ba977\transformed\core-ktx-1.13.1\res
+com.example.tlms.app-ui-tooling-preview-release-6 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\169ba6ddda065b73a9f9bf8cb426cf5d\transformed\ui-tooling-preview-release\res
+com.example.tlms.app-lifecycle-runtime-release-7 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\1ed01db37069984643d22eb49bcba81a\transformed\lifecycle-runtime-release\res
+com.example.tlms.app-ui-unit-release-8 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\1f09443054ebac101406400a0bf6a955\transformed\ui-unit-release\res
+com.example.tlms.app-foundation-release-9 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\1f8bd2a9860ceea0559920e02c3dc1eb\transformed\foundation-release\res
+com.example.tlms.app-lifecycle-viewmodel-ktx-2.8.6-10 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\26b692694104304a03c6ba63c2a5fd38\transformed\lifecycle-viewmodel-ktx-2.8.6\res
+com.example.tlms.app-material-ripple-release-11 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\28697b58d16808dca3d9c83899c6011c\transformed\material-ripple-release\res
+com.example.tlms.app-navigation-compose-2.8.1-12 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\2948a0a702902710b592266aa7e1c248\transformed\navigation-compose-2.8.1\res
+com.example.tlms.app-ui-graphics-release-13 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\2f060bb964b83e4003179ce58244f069\transformed\ui-graphics-release\res
+com.example.tlms.app-ui-tooling-release-14 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\3467d56132630df3d901d58493f0636f\transformed\ui-tooling-release\res
+com.example.tlms.app-activity-1.9.2-15 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\377915f3edc9e37876aee24ab855bd1c\transformed\activity-1.9.2\res
+com.example.tlms.app-lifecycle-livedata-core-2.8.6-16 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\39bca3b76750bfd1638142978cf4d9a7\transformed\lifecycle-livedata-core-2.8.6\res
+com.example.tlms.app-animation-core-release-17 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\3e4d579f9f02eff7f8c903a3ee77b6de\transformed\animation-core-release\res
+com.example.tlms.app-ui-text-release-18 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\3f6b0447577b0947d5172a9d0fc80e24\transformed\ui-text-release\res
+com.example.tlms.app-material3-release-19 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\40ef8aae67c7d42fee80c0d45c402367\transformed\material3-release\res
+com.example.tlms.app-material-release-20 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\4ac57139a8eb98e0e92f721666d65a19\transformed\material-release\res
+com.example.tlms.app-emoji2-1.3.0-21 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\4c922b125c3fc5021bae1e53d8c0f7b7\transformed\emoji2-1.3.0\res
+com.example.tlms.app-ui-release-22 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\54a9e263d9457a2a72cb62ad680ead8b\transformed\ui-release\res
+com.example.tlms.app-navigation-runtime-ktx-2.8.1-23 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\6264e4942b49ba6bdbd5551600682096\transformed\navigation-runtime-ktx-2.8.1\res
+com.example.tlms.app-animation-release-24 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\6568e2680edf6f8adf6d83d9a5b10f82\transformed\animation-release\res
+com.example.tlms.app-material-icons-extended-release-25 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\7b261d3b39ccb5cb4e5fbf977fe0f7b7\transformed\material-icons-extended-release\res
+com.example.tlms.app-material-icons-core-release-26 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\7b83c0485504883e5727305421b3ac07\transformed\material-icons-core-release\res
+com.example.tlms.app-lifecycle-viewmodel-compose-release-27 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\7c84c2c24ea3540344d2d32ab80f5857\transformed\lifecycle-viewmodel-compose-release\res
+com.example.tlms.app-ui-geometry-release-28 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\7feef147f11e6495ecfbc8d79a447fcf\transformed\ui-geometry-release\res
+com.example.tlms.app-core-1.13.1-29 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8d38aac83213ef07cfc0b56d1e49268e\transformed\core-1.13.1\res
+com.example.tlms.app-graphics-path-1.0.1-30 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8efb46e43969e606afeb4226a97e0f55\transformed\graphics-path-1.0.1\res
+com.example.tlms.app-lifecycle-runtime-compose-release-31 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\975ef9a441307ecad530500ef9b3b86b\transformed\lifecycle-runtime-compose-release\res
+com.example.tlms.app-ui-tooling-data-release-32 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\a0a90eb93586aadbffa60b99a47836c6\transformed\ui-tooling-data-release\res
+com.example.tlms.app-startup-runtime-1.1.1-33 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\a24ae3f529ff26eba706035f803ee50a\transformed\startup-runtime-1.1.1\res
+com.example.tlms.app-lifecycle-viewmodel-release-34 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\aeb7d74df2a48063cbc00407e69aaa33\transformed\lifecycle-viewmodel-release\res
+com.example.tlms.app-ui-test-manifest-1.7.2-35 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\b38ffe3de511da684e0cbc916188e532\transformed\ui-test-manifest-1.7.2\res
+com.example.tlms.app-lifecycle-runtime-ktx-release-36 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\b926a38757a31fb11d7d5826f9b1ce36\transformed\lifecycle-runtime-ktx-release\res
+com.example.tlms.app-savedstate-1.2.1-37 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\b92b701d0376b92a7ae8b77c1776e35c\transformed\savedstate-1.2.1\res
+com.example.tlms.app-runtime-saveable-release-38 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\bd2070b856d4dbeda439ea319244d643\transformed\runtime-saveable-release\res
+com.example.tlms.app-lifecycle-process-2.8.6-39 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\beedc4f12e22346e285240af2be47dbe\transformed\lifecycle-process-2.8.6\res
+com.example.tlms.app-profileinstaller-1.3.1-40 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\res
+com.example.tlms.app-navigation-common-2.8.1-41 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\d5040d8c078bfb2af46fe4501ef8b4ac\transformed\navigation-common-2.8.1\res
+com.example.tlms.app-foundation-layout-release-42 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\daa2a38a51c1f523069173b6a2e9c0b3\transformed\foundation-layout-release\res
+com.example.tlms.app-navigation-runtime-2.8.1-43 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\eb21c1cc9f116482a9d57f0e9080b744\transformed\navigation-runtime-2.8.1\res
+com.example.tlms.app-core-runtime-2.2.0-44 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\ebf8fc7dd61679e2d37f3c35d12aaad8\transformed\core-runtime-2.2.0\res
+com.example.tlms.app-ui-util-release-45 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\f0264ab84aef62df7ffbe17c01a39e31\transformed\ui-util-release\res
+com.example.tlms.app-navigation-common-ktx-2.8.1-46 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\f33591348255e5e4dfc4821294ec3523\transformed\navigation-common-ktx-2.8.1\res
+com.example.tlms.app-annotation-experimental-1.4.1-47 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\f73eb555190bb82a27c4080d3e8544bf\transformed\annotation-experimental-1.4.1\res
+com.example.tlms.app-customview-poolingcontainer-1.0.0-48 C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\f9883c7a8eae2453505e22fc755b6e1e\transformed\customview-poolingcontainer-1.0.0\res
+com.example.tlms.app-pngs-49 C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\build\generated\res\pngs\debug
+com.example.tlms.app-resValues-50 C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\build\generated\res\resValues\debug
+com.example.tlms.app-packageDebugResources-51 C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.tlms.app-packageDebugResources-52 C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.tlms.app-debug-53 C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.tlms.app-debug-54 C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\debug\res
+com.example.tlms.app-main-55 C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\res

@@ -1,0 +1,6 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_lesson
+drawable ic_promo_learn
+drawable ic_promo_rate
+style Theme.TLMS

@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.tlms.app-debug-53:/drawable_ic_lesson.xml.flat",
+        "source": "com.example.tlms.app-main-55:/drawable/ic_lesson.xml"
+    },
+    {
+        "merged": "com.example.tlms.app-debug-53:/drawable_ic_promo_learn.xml.flat",
+        "source": "com.example.tlms.app-main-55:/drawable/ic_promo_learn.xml"
+    },
+    {
+        "merged": "com.example.tlms.app-debug-53:/drawable_ic_promo_rate.xml.flat",
+        "source": "com.example.tlms.app-main-55:/drawable/ic_promo_rate.xml"
+    }
+]

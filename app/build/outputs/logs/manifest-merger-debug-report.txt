@@ -1,0 +1,330 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml:1:1-16:12
+INJECTED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml:1:1-16:12
+INJECTED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml:1:1-16:12
+INJECTED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml:1:1-16:12
+MERGED from [androidx.navigation:navigation-common:2.8.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\d5040d8c078bfb2af46fe4501ef8b4ac\transformed\navigation-common-2.8.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\eb21c1cc9f116482a9d57f0e9080b744\transformed\navigation-runtime-2.8.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\f33591348255e5e4dfc4821294ec3523\transformed\navigation-common-ktx-2.8.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\6264e4942b49ba6bdbd5551600682096\transformed\navigation-runtime-ktx-2.8.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\2948a0a702902710b592266aa7e1c248\transformed\navigation-compose-2.8.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.2.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\40ef8aae67c7d42fee80c0d45c402367\transformed\material3-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\008c75e4f6a817095356ba003d65dae0\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.8] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\7b83c0485504883e5727305421b3ac07\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.8] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\7b261d3b39ccb5cb4e5fbf977fe0f7b7\transformed\material-icons-extended-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.6.8] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\28697b58d16808dca3d9c83899c6011c\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-android:1.6.8] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\4ac57139a8eb98e0e92f721666d65a19\transformed\material-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\b92b701d0376b92a7ae8b77c1776e35c\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\daa2a38a51c1f523069173b6a2e9c0b3\transformed\foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\1f8bd2a9860ceea0559920e02c3dc1eb\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\3e4d579f9f02eff7f8c903a3ee77b6de\transformed\animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\6568e2680edf6f8adf6d83d9a5b10f82\transformed\animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\a0a90eb93586aadbffa60b99a47836c6\transformed\ui-tooling-data-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\1f09443054ebac101406400a0bf6a955\transformed\ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\7feef147f11e6495ecfbc8d79a447fcf\transformed\ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\169ba6ddda065b73a9f9bf8cb426cf5d\transformed\ui-tooling-preview-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\f0264ab84aef62df7ffbe17c01a39e31\transformed\ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\2f060bb964b83e4003179ce58244f069\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\b38ffe3de511da684e0cbc916188e532\transformed\ui-test-manifest-1.7.2\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\3f6b0447577b0947d5172a9d0fc80e24\transformed\ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\4c922b125c3fc5021bae1e53d8c0f7b7\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\beedc4f12e22346e285240af2be47dbe\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\975ef9a441307ecad530500ef9b3b86b\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\39bca3b76750bfd1638142978cf4d9a7\transformed\lifecycle-livedata-core-2.8.6\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\aeb7d74df2a48063cbc00407e69aaa33\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\1ed01db37069984643d22eb49bcba81a\transformed\lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\0a6ba1060c762a6ab3335db4d7a14865\transformed\lifecycle-viewmodel-savedstate-2.8.6\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\26b692694104304a03c6ba63c2a5fd38\transformed\lifecycle-viewmodel-ktx-2.8.6\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\b926a38757a31fb11d7d5826f9b1ce36\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\7c84c2c24ea3540344d2d32ab80f5857\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\54a9e263d9457a2a72cb62ad680ead8b\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\3467d56132630df3d901d58493f0636f\transformed\ui-tooling-release\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity-compose:1.9.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\120748ac5024e629deedaf773b231a15\transformed\activity-compose-1.9.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.9.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\1239dadc352a63aec171d70427cedb94\transformed\activity-ktx-1.9.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.9.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\377915f3edc9e37876aee24ab855bd1c\transformed\activity-1.9.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\61762aa85321e9c3169225e84e8877f5\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8efb46e43969e606afeb4226a97e0f55\transformed\graphics-path-1.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.13.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8d38aac83213ef07cfc0b56d1e49268e\transformed\core-1.13.1\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\f9883c7a8eae2453505e22fc755b6e1e\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\13fb722b44470052b6fe76d18e9ba977\transformed\core-ktx-1.13.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\0b09107aae4c51e1520da54eff797b12\transformed\runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\bd2070b856d4dbeda439ea319244d643\transformed\runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\f73eb555190bb82a27c4080d3e8544bf\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\17d8bb0f0e2c6ee58b062ff53b2a984a\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\02b7c0f6b0295e1a9222d00164c01f73\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\a24ae3f529ff26eba706035f803ee50a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\2a5cd7e959192effcb39b6318f56fe44\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\ebf8fc7dd61679e2d37f3c35d12aaad8\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml:1:11-69
+application
+ADDED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml:2:5-15:19
+INJECTED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml:2:5-15:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\b38ffe3de511da684e0cbc916188e532\transformed\ui-test-manifest-1.7.2\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\b38ffe3de511da684e0cbc916188e532\transformed\ui-test-manifest-1.7.2\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\4c922b125c3fc5021bae1e53d8c0f7b7\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\4c922b125c3fc5021bae1e53d8c0f7b7\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\beedc4f12e22346e285240af2be47dbe\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\beedc4f12e22346e285240af2be47dbe\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\3467d56132630df3d901d58493f0636f\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\3467d56132630df3d901d58493f0636f\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.core:core:1.13.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8d38aac83213ef07cfc0b56d1e49268e\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8d38aac83213ef07cfc0b56d1e49268e\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\17d8bb0f0e2c6ee58b062ff53b2a984a\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\17d8bb0f0e2c6ee58b062ff53b2a984a\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\a24ae3f529ff26eba706035f803ee50a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\a24ae3f529ff26eba706035f803ee50a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8d38aac83213ef07cfc0b56d1e49268e\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml:5:9-35
+	android:label
+		ADDED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml:4:9-29
+	android:allowBackup
+		ADDED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml:3:9-35
+	android:theme
+		ADDED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml:6:9-42
+activity#com.example.tlms.MainActivity
+ADDED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml:7:9-14:20
+	android:exported
+		ADDED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml:9:13-36
+	android:name
+		ADDED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml:8:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml:10:13-13:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml:11:17-69
+	android:name
+		ADDED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml:11:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml:12:17-77
+	android:name
+		ADDED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml:12:27-74
+uses-sdk
+INJECTED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml
+MERGED from [androidx.navigation:navigation-common:2.8.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\d5040d8c078bfb2af46fe4501ef8b4ac\transformed\navigation-common-2.8.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\d5040d8c078bfb2af46fe4501ef8b4ac\transformed\navigation-common-2.8.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\eb21c1cc9f116482a9d57f0e9080b744\transformed\navigation-runtime-2.8.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\eb21c1cc9f116482a9d57f0e9080b744\transformed\navigation-runtime-2.8.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\f33591348255e5e4dfc4821294ec3523\transformed\navigation-common-ktx-2.8.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\f33591348255e5e4dfc4821294ec3523\transformed\navigation-common-ktx-2.8.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\6264e4942b49ba6bdbd5551600682096\transformed\navigation-runtime-ktx-2.8.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\6264e4942b49ba6bdbd5551600682096\transformed\navigation-runtime-ktx-2.8.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\2948a0a702902710b592266aa7e1c248\transformed\navigation-compose-2.8.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\2948a0a702902710b592266aa7e1c248\transformed\navigation-compose-2.8.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\40ef8aae67c7d42fee80c0d45c402367\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\40ef8aae67c7d42fee80c0d45c402367\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\008c75e4f6a817095356ba003d65dae0\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\008c75e4f6a817095356ba003d65dae0\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.8] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\7b83c0485504883e5727305421b3ac07\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.8] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\7b83c0485504883e5727305421b3ac07\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.8] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\7b261d3b39ccb5cb4e5fbf977fe0f7b7\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.8] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\7b261d3b39ccb5cb4e5fbf977fe0f7b7\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.8] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\28697b58d16808dca3d9c83899c6011c\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.8] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\28697b58d16808dca3d9c83899c6011c\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.6.8] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\4ac57139a8eb98e0e92f721666d65a19\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.6.8] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\4ac57139a8eb98e0e92f721666d65a19\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\b92b701d0376b92a7ae8b77c1776e35c\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\b92b701d0376b92a7ae8b77c1776e35c\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\daa2a38a51c1f523069173b6a2e9c0b3\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\daa2a38a51c1f523069173b6a2e9c0b3\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\1f8bd2a9860ceea0559920e02c3dc1eb\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\1f8bd2a9860ceea0559920e02c3dc1eb\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\3e4d579f9f02eff7f8c903a3ee77b6de\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\3e4d579f9f02eff7f8c903a3ee77b6de\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\6568e2680edf6f8adf6d83d9a5b10f82\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\6568e2680edf6f8adf6d83d9a5b10f82\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\a0a90eb93586aadbffa60b99a47836c6\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\a0a90eb93586aadbffa60b99a47836c6\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\1f09443054ebac101406400a0bf6a955\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\1f09443054ebac101406400a0bf6a955\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\7feef147f11e6495ecfbc8d79a447fcf\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\7feef147f11e6495ecfbc8d79a447fcf\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\169ba6ddda065b73a9f9bf8cb426cf5d\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\169ba6ddda065b73a9f9bf8cb426cf5d\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\f0264ab84aef62df7ffbe17c01a39e31\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\f0264ab84aef62df7ffbe17c01a39e31\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\2f060bb964b83e4003179ce58244f069\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\2f060bb964b83e4003179ce58244f069\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\b38ffe3de511da684e0cbc916188e532\transformed\ui-test-manifest-1.7.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\b38ffe3de511da684e0cbc916188e532\transformed\ui-test-manifest-1.7.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\3f6b0447577b0947d5172a9d0fc80e24\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\3f6b0447577b0947d5172a9d0fc80e24\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\4c922b125c3fc5021bae1e53d8c0f7b7\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\4c922b125c3fc5021bae1e53d8c0f7b7\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\beedc4f12e22346e285240af2be47dbe\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\beedc4f12e22346e285240af2be47dbe\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\975ef9a441307ecad530500ef9b3b86b\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\975ef9a441307ecad530500ef9b3b86b\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\39bca3b76750bfd1638142978cf4d9a7\transformed\lifecycle-livedata-core-2.8.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\39bca3b76750bfd1638142978cf4d9a7\transformed\lifecycle-livedata-core-2.8.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\aeb7d74df2a48063cbc00407e69aaa33\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\aeb7d74df2a48063cbc00407e69aaa33\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\1ed01db37069984643d22eb49bcba81a\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\1ed01db37069984643d22eb49bcba81a\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\0a6ba1060c762a6ab3335db4d7a14865\transformed\lifecycle-viewmodel-savedstate-2.8.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\0a6ba1060c762a6ab3335db4d7a14865\transformed\lifecycle-viewmodel-savedstate-2.8.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\26b692694104304a03c6ba63c2a5fd38\transformed\lifecycle-viewmodel-ktx-2.8.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\26b692694104304a03c6ba63c2a5fd38\transformed\lifecycle-viewmodel-ktx-2.8.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\b926a38757a31fb11d7d5826f9b1ce36\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\b926a38757a31fb11d7d5826f9b1ce36\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\7c84c2c24ea3540344d2d32ab80f5857\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\7c84c2c24ea3540344d2d32ab80f5857\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\54a9e263d9457a2a72cb62ad680ead8b\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\54a9e263d9457a2a72cb62ad680ead8b\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\3467d56132630df3d901d58493f0636f\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\3467d56132630df3d901d58493f0636f\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.9.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\120748ac5024e629deedaf773b231a15\transformed\activity-compose-1.9.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\120748ac5024e629deedaf773b231a15\transformed\activity-compose-1.9.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\1239dadc352a63aec171d70427cedb94\transformed\activity-ktx-1.9.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\1239dadc352a63aec171d70427cedb94\transformed\activity-ktx-1.9.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.9.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\377915f3edc9e37876aee24ab855bd1c\transformed\activity-1.9.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\377915f3edc9e37876aee24ab855bd1c\transformed\activity-1.9.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\61762aa85321e9c3169225e84e8877f5\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\61762aa85321e9c3169225e84e8877f5\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8efb46e43969e606afeb4226a97e0f55\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8efb46e43969e606afeb4226a97e0f55\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8d38aac83213ef07cfc0b56d1e49268e\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8d38aac83213ef07cfc0b56d1e49268e\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\f9883c7a8eae2453505e22fc755b6e1e\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\f9883c7a8eae2453505e22fc755b6e1e\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\13fb722b44470052b6fe76d18e9ba977\transformed\core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\13fb722b44470052b6fe76d18e9ba977\transformed\core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\0b09107aae4c51e1520da54eff797b12\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\0b09107aae4c51e1520da54eff797b12\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\bd2070b856d4dbeda439ea319244d643\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\bd2070b856d4dbeda439ea319244d643\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\f73eb555190bb82a27c4080d3e8544bf\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\f73eb555190bb82a27c4080d3e8544bf\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\17d8bb0f0e2c6ee58b062ff53b2a984a\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\17d8bb0f0e2c6ee58b062ff53b2a984a\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\02b7c0f6b0295e1a9222d00164c01f73\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\02b7c0f6b0295e1a9222d00164c01f73\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\a24ae3f529ff26eba706035f803ee50a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\a24ae3f529ff26eba706035f803ee50a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\2a5cd7e959192effcb39b6318f56fe44\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\2a5cd7e959192effcb39b6318f56fe44\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\ebf8fc7dd61679e2d37f3c35d12aaad8\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\ebf8fc7dd61679e2d37f3c35d12aaad8\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\kimdv\Рабочий стол\Studying\Vibecoding\TLMS\app\src\main\AndroidManifest.xml
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\b38ffe3de511da684e0cbc916188e532\transformed\ui-test-manifest-1.7.2\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\b38ffe3de511da684e0cbc916188e532\transformed\ui-test-manifest-1.7.2\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\b38ffe3de511da684e0cbc916188e532\transformed\ui-test-manifest-1.7.2\AndroidManifest.xml:24:13-63
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\4c922b125c3fc5021bae1e53d8c0f7b7\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\beedc4f12e22346e285240af2be47dbe\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\beedc4f12e22346e285240af2be47dbe\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\a24ae3f529ff26eba706035f803ee50a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\a24ae3f529ff26eba706035f803ee50a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\4c922b125c3fc5021bae1e53d8c0f7b7\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\4c922b125c3fc5021bae1e53d8c0f7b7\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\4c922b125c3fc5021bae1e53d8c0f7b7\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\4c922b125c3fc5021bae1e53d8c0f7b7\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\4c922b125c3fc5021bae1e53d8c0f7b7\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\4c922b125c3fc5021bae1e53d8c0f7b7\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\4c922b125c3fc5021bae1e53d8c0f7b7\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\beedc4f12e22346e285240af2be47dbe\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\beedc4f12e22346e285240af2be47dbe\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\beedc4f12e22346e285240af2be47dbe\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:30:17-78
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\3467d56132630df3d901d58493f0636f\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\3467d56132630df3d901d58493f0636f\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.2] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\3467d56132630df3d901d58493f0636f\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8d38aac83213ef07cfc0b56d1e49268e\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8d38aac83213ef07cfc0b56d1e49268e\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8d38aac83213ef07cfc0b56d1e49268e\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+permission#com.example.tlms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8d38aac83213ef07cfc0b56d1e49268e\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8d38aac83213ef07cfc0b56d1e49268e\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8d38aac83213ef07cfc0b56d1e49268e\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8d38aac83213ef07cfc0b56d1e49268e\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8d38aac83213ef07cfc0b56d1e49268e\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+uses-permission#com.example.tlms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8d38aac83213ef07cfc0b56d1e49268e\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\8d38aac83213ef07cfc0b56d1e49268e\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\kimdv\.gradle\caches\9.0-milestone-1\transforms\cc5fe7461d583e72ded9f4e95086e21d\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
